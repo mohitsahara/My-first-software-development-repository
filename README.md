@@ -6,3 +6,6 @@ About Me as a Software Developer
 I am a graduate student in data science and focusing on remote sensing and machine learning with Python.
 What I've Learned About Software Versioning
 Version control with Git enables branching for safe experimentation, pull requests for collaborative review, and commits to track changes without overwriting main code
+
+
+Analysis of Python
